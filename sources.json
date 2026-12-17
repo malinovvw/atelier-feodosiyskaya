@@ -1,0 +1,28 @@
+{
+  "verified": "2026-12-17",
+  "source": "https://yandex.ru/maps/org/atelye/16854494235/",
+  "name": "Ателье",
+  "address": "Москва, Феодосийская ул., 1, корп. 1",
+  "phone": "+7 (926) 370-32-45",
+  "hours": "Пн–Пт 10:00–20:00; Сб 11:00–19:00; Вс 11:00–18:00",
+  "confirmedFeatures": [
+    "Ремонт одежды",
+    "Подгонка"
+  ],
+  "photos": [
+    {
+      "file": "photo-1.webp",
+      "source": "https://avatars.mds.yandex.net/get-altay/11383572/2a0000018d507b81313b368cf8ee9b86b6bc/XXL_height"
+    },
+    {
+      "file": "photo-2.webp",
+      "source": "https://avatars.mds.yandex.net/get-altay/1633071/2a0000016800343bb30eadbfdcc02377abf9/XXL_height"
+    },
+    {
+      "file": "photo-3.webp",
+      "source": "https://avatars.mds.yandex.net/get-altay/14402904/2a0000019458c634258d6afbef3d2c39c748/XXL_height"
+    }
+  ],
+  "logo": null,
+  "notes": "Only confirmed Yandex Maps facts. No unverified prices or review quotations. Original My Ryadom and first batch unchanged."
+}
